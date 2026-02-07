@@ -4,14 +4,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ReplayIT SRE Incident Simulator</title>
+  <title>Incident Replay Simulator</title>
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
   <header class="header">
     <div class="container header-container">
-      <a href="index.html" class="logo">ReplayIT</a>
-      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <a href="index.html" class="logo">Incident Replay Simulator</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
       <nav class="nav" id="nav">
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link current">Home</a></li>
@@ -26,31 +26,31 @@
   <main>
     <section class="hero">
       <div class="container">
-        <h1>Master Incident Response with ReplayIT</h1>
-        <p>Simulate real-world SRE incidents in a controlled environment and sharpen your team's response skills.</p>
-        <a href="services.html" class="btn">Explore Simulations</a>
+        <h1>Learn Incident Response by Simulating Real SRE Scenarios</h1>
+        <p>Train your team with hands-on incident replay exercises built on actual production events.</p>
+        <a href="services.html" class="btn">View Simulations</a>
       </div>
     </section>
 
     <section class="features container">
       <article class="feature">
-        <h3>Realistic Incident Replay</h3>
-        <p>Experience incident scenarios as they unfolded, with detailed timelines and system outputs.</p>
+        <h3>Realistic Incident Playback</h3>
+        <p>Replay complex operational incidents with real data and interactive timelines.</p>
       </article>
       <article class="feature">
-        <h3>Team Collaboration</h3>
-        <p>Coordinate with your team in the simulation environment to improve communication and resolution.</p>
+        <h3>Team Coordination Practice</h3>
+        <p>Simulate cross-team collaboration and communication during critical outages.</p>
       </article>
       <article class="feature">
-        <h3>Performance Metrics</h3>
-        <p>Analyze key SRE metrics post-simulation to identify strengths and areas for improvement.</p>
+        <h3>Post-Incident Analytics</h3>
+        <p>Get summary reports and metrics to drive continuous improvement.</p>
       </article>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container footer-container">
-      <p>© 2026 ReplayIT. All rights reserved.</p>
+      <p>© 2026 Incident Replay Simulator. All rights reserved.</p>
     </div>
   </footer>
 
@@ -64,14 +64,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>About ReplayIT</title>
+  <title>About Us - Incident Replay Simulator</title>
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
   <header class="header">
     <div class="container header-container">
-      <a href="index.html" class="logo">ReplayIT</a>
-      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <a href="index.html" class="logo">Incident Replay Simulator</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
       <nav class="nav" id="nav">
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link">Home</a></li>
@@ -85,16 +85,16 @@
 
   <main>
     <section class="about container">
-      <h1>About ReplayIT</h1>
-      <p>ReplayIT equips SRE and engineering teams with tools to review, practice, and improve incident response through realistic incident replays that reflect real production challenges.</p>
-      <p>Our platform fosters learning from past events by enabling simulation in safe environments, facilitating continuous improvement in reliability and operational maturity.</p>
-      <p>Founded by engineers for engineers, ReplayIT bridges the gap between theory and practice in incident management training.</p>
+      <h1>About Incident Replay Simulator</h1>
+      <p>We provide a platform built by engineers, for engineers to simulate live incident scenarios and sharpen response practices.</p>
+      <p>Our goal is to help teams develop familiarity, coordination, and confidence in handling real-life outages.</p>
+      <p>Through detailed replays and analytic insights, organizations can identify gaps and improve reliability culture.</p>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container footer-container">
-      <p>© 2026 ReplayIT. All rights reserved.</p>
+      <p>© 2026 Incident Replay Simulator. All rights reserved.</p>
     </div>
   </footer>
 
@@ -108,14 +108,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Simulations | ReplayIT</title>
+  <title>Simulations - Incident Replay Simulator</title>
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
   <header class="header">
     <div class="container header-container">
-      <a href="index.html" class="logo">ReplayIT</a>
-      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <a href="index.html" class="logo">Incident Replay Simulator</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
       <nav class="nav" id="nav">
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link">Home</a></li>
@@ -129,34 +129,34 @@
 
   <main>
     <section class="simulations container">
-      <h1>Incident Replay Simulations</h1>
-      <p>Choose from a variety of real-world incident scenarios designed to challenge and enhance your team’s SRE skills.</p>
+      <h1>Incident Simulations</h1>
+      <p>Train with a variety of past incidents tailored to replicate challenges of large-scale operations.</p>
 
-      <div class="simulation-list">
+      <div class="sim-list">
         <article class="simulation">
-          <h3>Multi-Region Outage</h3>
-          <p>Simulate a service disruption affecting multiple data centers with complex failover requirements.</p>
+          <h3>Network Outage Scenario</h3>
+          <p>Simulate a multi-region network failure and coordinate service recovery.</p>
+          <a href="#" class="btn">Start Simulation</a>
+        </article>
+        <article class="simulation">
+          <h3>Database Failover Drill</h3>
+          <p>Practice handling database failover events with minimal impact.</p>
           <a href="#" class="btn">Start Simulation</a>
         </article>
         <article class="simulation">
           <h3>API Latency Spike</h3>
-          <p>Experience debugging elevated latency and cascading failures in a microservices architecture.</p>
-          <a href="#" class="btn">Start Simulation</a>
-        </article>
-        <article class="simulation">
-          <h3>Database Failover</h3>
-          <p>Practice maneuvering through primary database failure and automated failover processes.</p>
+          <p>Debug and mitigate cascading latency across distributed services.</p>
           <a href="#" class="btn">Start Simulation</a>
         </article>
       </div>
 
-      <p class="note">Contact us for custom scenarios tailored to your platform.</p>
+      <p>Need a custom scenario? Contact us for tailored simulations.</p>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container footer-container">
-      <p>© 2026 ReplayIT. All rights reserved.</p>
+      <p>© 2026 Incident Replay Simulator. All rights reserved.</p>
     </div>
   </footer>
 
@@ -170,14 +170,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Contact | ReplayIT</title>
+  <title>Contact Us - Incident Replay Simulator</title>
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
   <header class="header">
     <div class="container header-container">
-      <a href="index.html" class="logo">ReplayIT</a>
-      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <a href="index.html" class="logo">Incident Replay Simulator</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
       <nav class="nav" id="nav">
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link">Home</a></li>
@@ -192,13 +192,12 @@
   <main>
     <section class="contact container">
       <h1>Contact Us</h1>
-      <p>If you want to learn more or request custom incidents, reach out to our team.</p>
-
+      <p>We’re here to answer your questions and discuss simulation needs.</p>
       <address class="contact-info">
-        900 Cloud Drive,<br />
-        Tech Park, Silicon Valley<br />
-        Phone: (123) 456-7890<br />
-        Email: support@replayit.com
+        200 Tech Way,<br />
+        Silicon Valley, CA 94085<br />
+        Phone: (408) 555-1234<br />
+        Email: support@incidentreplay.com
       </address>
 
       <form action="#" method="post" class="contact-form" novalidate>
@@ -209,7 +208,7 @@
         <input type="email" id="email" name="email" required />
 
         <label for="message">Message</label>
-        <textarea id="message" name="message" rows="5" required></textarea>
+        <textarea id="message" name="message" rows="4" required></textarea>
 
         <button type="submit" class="btn">Send Message</button>
       </form>
@@ -218,7 +217,7 @@
 
   <footer class="footer">
     <div class="container footer-container">
-      <p>© 2026 ReplayIT. All rights reserved.</p>
+      <p>© 2026 Incident Replay Simulator. All rights reserved.</p>
     </div>
   </footer>
 
@@ -231,8 +230,8 @@ body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
     Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
-  background: #fff;
-  color: #222;
+  background-color: #fff;
+  color: #2e3740;
   line-height: 1.5;
   font-size: 16px;
 }
@@ -245,12 +244,12 @@ body {
 }
 
 .header {
-  background-color: #002b45;
-  color: white;
-  padding: 0.5rem 0;
+  background-color: #1a2935;
+  padding: 0.75rem 0;
   position: sticky;
   top: 0;
-  z-index: 1000;
+  z-index: 10;
+  color: white;
 }
 
 .header-container {
@@ -261,9 +260,9 @@ body {
 
 .logo {
   font-weight: 700;
-  font-size: 1.6rem;
-  text-decoration: none;
+  font-size: 1.5rem;
   color: white;
+  text-decoration: none;
 }
 
 .menu-toggle {
@@ -281,49 +280,49 @@ body {
 }
 
 .nav-list {
-  list-style: none;
-  margin: 0;
+  list-style-type: none;
   padding: 0;
+  margin: 0;
 }
 
 .nav-link {
   color: white;
   text-decoration: none;
-  padding: 0.75rem 1rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 0.75rem 0;
+  border-top: 1px solid rgba(255,255,255,0.1);
 }
 
 .nav-link:hover,
 .nav-link.current {
-  background-color: #004677;
+  background-color: #234a77;
 }
 
 .hero {
-  background-color: #e8f0f8;
+  background-color: #e9f0f8;
   text-align: center;
   padding: 4rem 1rem 3rem;
   margin-bottom: 2rem;
 }
 
 .hero h1 {
-  font-size: 2.2rem;
+  font-size: 2rem;
+  color: #0d2644;
   margin-bottom: 0.5rem;
-  color: #003050;
 }
 
 .hero p {
-  font-size: 1.1rem;
   max-width: 600px;
   margin: 0 auto 1.5rem auto;
-  color: #33485b;
+  color: #425466;
+  font-size: 1.1rem;
 }
 
 .btn {
-  background-color: #003050;
+  background-color: #1a2935;
   color: white;
   padding: 0.75rem 1.5rem;
   border: none;
-  border-radius: 4px;
+  border-radius: 5px;
   font-weight: 600;
   cursor: pointer;
   text-decoration: none;
@@ -331,7 +330,7 @@ body {
 
 .btn:hover,
 .btn:focus {
-  background-color: #00203b;
+  background-color: #162134;
 }
 
 .features {
@@ -342,58 +341,52 @@ body {
 }
 
 .feature {
-  background-color: #f5f9fc;
+  background-color: #f1f5f9;
   padding: 1rem;
-  border-radius: 4px;
+  border-radius: 6px;
 }
 
 .feature h3 {
-  color: #003050;
   margin-bottom: 0.5rem;
+  color: #1a2935;
 }
 
 .about,
 .simulations,
 .contact {
-  margin-bottom: 3rem;
-}
-
-.about p,
-.simulations p,
-.contact p {
   max-width: 700px;
-  margin-bottom: 1.5rem;
-  color: #444;
+  margin: 0 auto 2rem auto;
+  color: #3a4a63;
 }
 
-.simulation-list {
+.sim-list {
   display: flex;
   flex-direction: column;
   gap: 1rem;
 }
 
 .simulation {
-  background-color: #f0f6fb;
+  background-color: #f4f7fb;
   padding: 1rem;
-  border-radius: 4px;
-  box-shadow: 0 0 5px rgba(0,0,0,0.05);
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
 }
 
 .simulation h3 {
   margin-bottom: 0.5rem;
-  color: #003050;
+  color: #1a2935;
 }
 
 .note {
   font-style: italic;
-  color: #666;
+  text-align: center;
+  color: #576674;
   margin-top: 1rem;
 }
 
 .contact-info {
   font-style: normal;
-  margin-bottom: 2rem;
-  color: #333;
+  margin-bottom: 1.5rem;
 }
 
 .contact-form {
@@ -406,21 +399,40 @@ body {
 
 .contact-form label {
   font-weight: 600;
+  color: #2e3740;
 }
 
 .contact-form input,
 .contact-form textarea {
   padding: 0.5rem;
-  border: 1px solid #bbb;
-  border-radius: 3px;
-  font-family: inherit;
   font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
   color: #222;
 }
 
 .contact-form button {
   width: fit-content;
-  padding: 0.5rem 1.2rem;
+  padding: 0.5rem 1rem;
+  background-color: #1a2935;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.contact-form button:hover,
+.contact-form button:focus {
+  background-color: #162134;
+}
+
+.footer {
+  background-color: #e4e9f2;
+  color: #64748b;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
 }
 
 /* Responsive */
@@ -432,19 +444,21 @@ body {
   }
 
   .nav-link {
-    border-top: none;
-    padding: 0 1rem;
+    border: none;
+    padding: 0 1.5rem;
   }
 
   .menu-toggle {
     display: none;
   }
 
-  .features, .simulation-list {
+  .features,
+  .sim-list {
     flex-direction: row;
   }
 
-  .feature, .simulation {
+  .feature,
+  .simulation {
     flex: 1 1 30%;
   }
 }
@@ -456,6 +470,22 @@ document.addEventListener("DOMContentLoaded", () => {
   menuToggle.addEventListener("click", () => {
     const expanded = menuToggle.getAttribute("aria-expanded") === "true";
     menuToggle.setAttribute("aria-expanded", String(!expanded));
-    nav.style.display = expanded ? "none" : "flex";
+    if (expanded) {
+      nav.style.display = "none";
+    } else {
+      nav.style.display = "flex";
+    }
   });
 });
+{
+  "direction": "...",
+  "regime": "...",
+  "risk_reward": "...",
+  "levels": [
+    "...",
+    "...",
+    "..."
+  ],
+  "tweet2": "...",
+  "tweet3": "..."
+}
